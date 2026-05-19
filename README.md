@@ -1,23 +1,44 @@
-# AI Report Generator (Frontend)
+# AI Report Generator
 
-A React-based frontend for an AI-powered report generation tool.
+Turn raw problems into structured, actionable insights.
 
-## 🚀 Features
+🔗 **Live:** https://ai-report-generator-frontend-kappa.vercel.app
 
-- Generate structured reports from raw input
-- Supports Business, Technical, and General analysis modes
-- Clean and responsive UI
-- Connected to FastAPI backend with Groq LLM
+---
 
-## 🛠 Tech Stack
+## Overview
 
-- React
-- CSS
-- FastAPI (backend)
-- Groq API
+Enter any problem and generate a structured report with a summary, insights, risk breakdown (High / Medium / Low), and actionable recommendations.
 
-## ⚙️ Setup
+Powered by a FastAPI backend using **LLaMA 3.1 (via Groq)**.
 
+---
+
+## Modes
+
+- 💼 **Business** — revenue, operations, customer impact  
+- ⚙️ **Technical** — performance, scalability, system risks  
+- 💡 **General** — practical overview and advice  
+
+---
+
+## Stack
+
+React · CSS · Vercel  
+
+Backend → https://github.com/DanelAdatia/ai-report-generator-backend  
+
+---
+
+## Run locally
 ```bash
 npm install
 npm start
+```
+
+Add a `.env` file:
+
+```env
+REACT_APP_API_URL=http://localhost:8000
+```
+---
